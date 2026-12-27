@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/mocny-gaz/aternos-debloat/refs/heads/main/debl
 
 user scripts to remove red adblock notice overlay, fix usability and lag/freeze. best used with **Tampermonkey**
 
-### to **remove the overlay** use(adguard extra):
+### to **remove red overlay** use(adguard extra):
 
 https://userscripts.adtidy.org/release/adguard-extra/1.0/adguard-extra.user.js
 
